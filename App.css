@@ -1,0 +1,71 @@
+/* Full page center */
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  width: 100%;
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card styling */
+.dev-card {
+  background-color: white;
+  padding: 1%;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  max-width: 19%;
+
+}
+
+/* Picture container */
+.image-container {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+/* Picture styling */
+.dev-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #3498db;
+}
+
+/* Info text */
+.info-container h2 {
+ padding: 1%;
+ margin-bottom: 1%;
+  
+}
+
+.info-container li {
+  list-style: none;
+  padding: 1%;
+}
+
+.info-container p{
+    padding: 1%;
+    color: black;
+    margin-top: 1.5%;
+
+
+}
+
+/* Email link */
+.info-container a {
+  color: #3498db;
+  text-decoration: none;
+}
+.info-container a:hover {
+  text-decoration: underline;
+}
